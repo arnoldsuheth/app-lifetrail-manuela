@@ -1013,6 +1013,12 @@ html[data-tema="manu-noite"] .m-linhas .c-t:after{color:#9fd2f7}
 .m-linhas .c-eq{background-image:linear-gradient(120deg,#eaf4fe,#ffffff 55%),linear-gradient(145deg,#ffffff,#b9c6d6 45%,#eef3f8 60%,#9fd2f7)!important}
 html[data-tema="manu-noite"] .m-linhas .c-eq{background-image:linear-gradient(120deg,#1b3a6c,#0f1e3b 60%),linear-gradient(145deg,#5f7392,#24406e 50%,#6fb6ef)!important}
 .m-linhas .c-t b{font:800 18px Inter,system-ui!important}.m-linhas .c-t small{letter-spacing:.14em!important;font-weight:800!important}
+/* carinhas sobre vidro (enaltece a cor de cada humor) */
+.m-hb button i{position:relative;width:50px!important;height:50px!important;padding:4px!important;background:linear-gradient(150deg,rgba(255,255,255,.75),rgba(255,255,255,.15)) padding-box,linear-gradient(145deg,#ffffff,var(--c) 55%,#ffffff) border-box!important;border:1.5px solid transparent!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 8px 18px -8px var(--c),inset 0 0 14px color-mix(in srgb,var(--c) 55%,transparent),inset 0 2px 2px #ffffffcc!important}
+.m-hb button i:after{content:'';position:absolute;left:8px;top:5px;width:20px;height:9px;border-radius:50%;background:linear-gradient(180deg,rgba(255,255,255,.85),rgba(255,255,255,0));pointer-events:none}
+.m-hb button i .m-rosto{border-radius:50%;box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 70%,#fff)}
+html[data-tema="manu-noite"] .m-hb button i{background:linear-gradient(150deg,rgba(255,255,255,.22),rgba(255,255,255,.04)) padding-box,linear-gradient(145deg,#ffffff88,var(--c) 55%,#ffffff55) border-box!important}
+.m-hb button:not(.on) i{filter:none}
 </style></head>
 <body>
 <div class="ambiente" id="ambiente" aria-hidden="true"></div>
