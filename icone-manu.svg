@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Ícone M de vidro para o app da Manu</title>
+  <desc id="desc">Inicial M tridimensional em vidro azul claro, com bordas brilhantes sobre fundo azul suave.</desc>
+  <defs><linearGradient id="prata" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".45" stop-color="#b3bcc7"/><stop offset=".6" stop-color="#eef2f6"/><stop offset="1" stop-color="#a9b3bf"/></linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6fbff"/><stop offset=".52" stop-color="#dceeff"/><stop offset="1" stop-color="#b9d9f8"/></linearGradient>
+    <radialGradient id="backGlow" cx="50%" cy="43%" r="66%"><stop stop-color="#fff" stop-opacity=".95"/><stop offset=".48" stop-color="#d8edff" stop-opacity=".53"/><stop offset="1" stop-color="#73afe9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="glassFace" x1=".12" y1=".05" x2=".9" y2=".98"><stop stop-color="#fff" stop-opacity=".96"/><stop offset=".17" stop-color="#bde5ff" stop-opacity=".88"/><stop offset=".39" stop-color="#72b7f2" stop-opacity=".92"/><stop offset=".56" stop-color="#e4f6ff" stop-opacity=".95"/><stop offset=".76" stop-color="#77b7ed" stop-opacity=".94"/><stop offset="1" stop-color="#3d82c9" stop-opacity=".98"/></linearGradient>
+    <linearGradient id="glassSide" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6da8df"/><stop offset=".5" stop-color="#3779bc"/><stop offset="1" stop-color="#1c528d"/></linearGradient>
+    <linearGradient id="edgeLight" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#fff" stop-opacity=".98"/><stop offset=".5" stop-color="#d7f0ff" stop-opacity=".82"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>
+    <radialGradient id="floorGlow"><stop stop-color="#4c92d0" stop-opacity=".28"/><stop offset="1" stop-color="#4c92d0" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-35%" y="-30%" width="170%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="13" result="blur"/><feOffset dy="16" dx="3" result="offset"/><feColorMatrix in="offset" type="matrix" values="0 0 0 0 0.1 0 0 0 0 0.3 0 0 0 0 0.52 0 0 0 .27 0" result="shadow"/><feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="shine" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <path id="mshape" d="M124 355 158 151Q161 136 176 136H185L256 229 327 136H336Q351 136 354 151L388 355Q391 371 375 374L337 381Q321 384 318 368L300 260 270 307Q256 328 242 307L212 260 194 368Q191 384 175 381L137 374Q121 371 124 355Z"/>
+    <clipPath id="mclip"><use href="#mshape"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="url(#tile)"/>
+  <circle cx="256" cy="250" r="214" fill="none" stroke="url(#prata)" stroke-width="3" opacity=".75"/>
+  <circle cx="256" cy="243" r="207" fill="url(#backGlow)"/>
+  <circle cx="256" cy="267" r="188" fill="url(#floorGlow)"/>
+  <g fill="none" stroke-linecap="round" opacity=".48"><path d="M75 157c27-55 76-92 130-105" stroke="#fff" stroke-width="3"/><path d="M435 350c-24 49-69 83-119 98" stroke="#fff" stroke-width="2"/></g>
+  <ellipse cx="258" cy="409" rx="137" ry="24" fill="#4b87c2" opacity=".2" filter="url(#shine)"/>
+  <g filter="url(#shadow)" transform="translate(256 262) scale(1.12) translate(-256 -262)">
+    <use href="#mshape" transform="translate(0 15)" fill="#1b5288" opacity=".65"/>
+    <use href="#mshape" transform="translate(0 8)" fill="url(#glassSide)"/>
+    <use href="#mshape" fill="url(#glassFace)" stroke="#fff" stroke-opacity=".94" stroke-width="6" stroke-linejoin="round"/>
+    <g clip-path="url(#mclip)" fill="none" stroke-linecap="round">
+      <path d="M144 340 176 158 255 266 336 156 369 340" stroke="url(#edgeLight)" stroke-width="10" opacity=".8"/>
+      <path d="M162 347 190 190 255 278 321 190 349 347" stroke="#fff" stroke-opacity=".52" stroke-width="3"/>
+      <path d="M178 144 238 222" stroke="#fff" stroke-opacity=".92" stroke-width="7"/>
+      <path d="M273 223 332 145" stroke="#fff" stroke-opacity=".77" stroke-width="6"/>
+      <path d="M210 281 241 326" stroke="#eaf8ff" stroke-opacity=".62" stroke-width="3"/>
+      <path d="M302 281 271 326" stroke="#eaf8ff" stroke-opacity=".62" stroke-width="3"/>
+    </g>
+    <path d="M171 151 182 151 253 247 256 229 185 136 176 136Q161 136 158 151L124 355Q121 371 137 374L144 375 174 161Q176 151 171 151Z" fill="#fff" opacity=".34"/>
+  </g>
+  <g fill="#fff" opacity=".94" filter="url(#shine)"><path d="M395 116l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M108 329l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+  <circle cx="365" cy="174" r="5" fill="#fff" opacity=".95"/>
+</svg>
